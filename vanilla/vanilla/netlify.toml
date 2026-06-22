@@ -1,0 +1,10 @@
+# Netlify configuration for Vanilla (Vite + React SPA)
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Single-page-app fallback so client-side routes work on refresh / deep links
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
